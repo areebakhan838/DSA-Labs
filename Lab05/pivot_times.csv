@@ -1,0 +1,6 @@
+Algorithm,Time_ms
+First Element,48.9176
+Random Pivot,1.0268
+Median of Three,0.7319
+Merge Sort,3.516
+std::sort,0.3128
